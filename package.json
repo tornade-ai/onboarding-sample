@@ -1,0 +1,9 @@
+{
+  "name": "onboarding-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny to-do app used by the Tornade onboarding tour",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
