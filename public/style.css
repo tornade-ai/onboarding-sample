@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; background: #fafafa; color: #222; }
+main { max-width: 28rem; margin: 4rem auto; }
+form { display: flex; gap: .5rem; }
+input { flex: 1; padding: .5rem; }
+li { padding: .4rem 0; cursor: pointer; }
+li.done { text-decoration: line-through; color: #999; }
